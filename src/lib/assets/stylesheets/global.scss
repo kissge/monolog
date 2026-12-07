@@ -233,7 +233,8 @@ main {
 }
 
 :target {
-  animation: target-highlight 1s 3;
+  scroll-margin-top: 50vh;
+  animation: target-highlight 1s 10;
 }
 
 @keyframes target-highlight {
