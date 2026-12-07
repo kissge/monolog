@@ -6,10 +6,15 @@
 @import './color-emoji';
 
 * {
-  text-wrap: pretty;
-  word-break: auto-phrase;
-  overflow-wrap: anywhere;
-  line-break: strict;
+  text-spacing-trim: space-first;
+  text-autospace: normal;
+
+  @media screen and (width > 800px) {
+    text-wrap: pretty;
+    word-break: auto-phrase;
+    overflow-wrap: anywhere;
+    line-break: strict;
+  }
 }
 
 body {

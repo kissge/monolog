@@ -53,6 +53,10 @@
   p {
     text-align: justify;
     text-indent: 1em;
+
+    @media screen and (width <= 800px) {
+      text-align: left;
+    }
   }
 
   blockquote {
