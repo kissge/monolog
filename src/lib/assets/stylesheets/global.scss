@@ -265,3 +265,7 @@ dialog {
 ::backdrop {
   background-color: #000a;
 }
+
+[data-ad-status='unfilled'] {
+  display: none;
+}
